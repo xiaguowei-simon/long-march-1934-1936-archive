@@ -1,0 +1,31 @@
+{
+  "name": "long-march-1934-1936-archive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "长征｜1934—1936 历史研究馆 — 离线优先中文历史深度学习 PWA",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "validate-data": "node scripts/validate-data.mjs",
+    "test": "vitest run",
+    "test:acceptance": "vitest run tests/acceptance"
+  },
+  "dependencies": {
+    "lucide-react": "^1.47.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-router-dom": "^7.14.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "typescript": "^6.0.2",
+    "vite": "^8.0.8",
+    "vitest": "^4.1.4"
+  }
+}

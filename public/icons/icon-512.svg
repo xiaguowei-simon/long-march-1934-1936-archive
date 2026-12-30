@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#132336"/>
+  <rect x="40" y="40" width="432" height="432" rx="64" fill="none" stroke="#F5F1E8" stroke-opacity="0.22" stroke-width="4"/>
+  <path d="M104 354 C162 344, 188 278, 228 288 C268 298, 288 206, 336 198 C374 192, 390 154, 418 142" fill="none" stroke="#F5F1E8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M228 288 C248 258, 272 252, 294 268" fill="none" stroke="#C95B57" stroke-width="6" stroke-dasharray="10 8" stroke-linecap="round"/>
+  <circle cx="104" cy="354" r="13" fill="#F5F1E8"/>
+  <circle cx="228" cy="288" r="14" fill="#C95B57"/>
+  <circle cx="336" cy="198" r="13" fill="#F5F1E8"/>
+  <circle cx="418" cy="142" r="16" fill="#C95B57"/>
+  <rect x="96" y="104" width="104" height="104" rx="12" fill="#8C2826"/>
+  <text x="148" y="176" text-anchor="middle" font-family="Songti SC, Noto Serif SC, Georgia, serif" font-size="60" font-weight="700" fill="#F5F1E8">史</text>
+  <text x="256" y="424" text-anchor="middle" font-family="Songti SC, Noto Serif SC, Georgia, serif" font-size="40" fill="#F5F1E8" fill-opacity="0.9" letter-spacing="6">1934 — 1936</text>
+</svg>

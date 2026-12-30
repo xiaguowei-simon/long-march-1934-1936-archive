@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="38" fill="#132336"/>
+  <rect x="16" y="16" width="160" height="160" rx="24" fill="none" stroke="#F5F1E8" stroke-opacity="0.24" stroke-width="2"/>
+  <path d="M40 132 C62 128, 72 104, 86 108 C100 112, 108 78, 126 76 C140 74, 146 58, 156 54" fill="none" stroke="#F5F1E8" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="40" cy="132" r="5" fill="#F5F1E8"/>
+  <circle cx="86" cy="108" r="5" fill="#C95B57"/>
+  <circle cx="126" cy="76" r="5" fill="#F5F1E8"/>
+  <circle cx="156" cy="54" r="6" fill="#C95B57"/>
+  <rect x="38" y="42" width="38" height="38" rx="4" fill="#8C2826"/>
+  <text x="57" y="68" text-anchor="middle" font-family="Songti SC, Noto Serif SC, Georgia, serif" font-size="22" font-weight="700" fill="#F5F1E8">史</text>
+  <text x="96" y="158" text-anchor="middle" font-family="Songti SC, Noto Serif SC, Georgia, serif" font-size="16" fill="#F5F1E8" fill-opacity="0.88" letter-spacing="2">1934–1936</text>
+</svg>
